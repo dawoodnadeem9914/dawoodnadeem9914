@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="424" viewBox="0 0 1000 424">
+  <rect x="1" y="1" width="998" height="422" rx="12" fill="#1a1b27" stroke="#2f334d"/>
+  <text x="32" y="44" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#c0caf5">How I build software</text>
+  <line x1="32" y1="62" x2="968" y2="62" stroke="#2f334d"/>
+  <rect x="32" y="82" width="458" height="146" rx="8" fill="#24283b"/>
+  <rect x="32" y="82" width="4" height="146" rx="2" fill="#7aa2f7"/>
+  <text x="54" y="116" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#7aa2f7">Security by default</text>
+  <text x="54" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Row Level Security on every table (OrderFlow)</text>
+  <text x="54" y="174" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Role-based access with Spring Security (Library Pro)</text>
+  <text x="54" y="200" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Never trust client prices, stock or roles</text>
+  <rect x="510" y="82" width="458" height="146" rx="8" fill="#24283b"/>
+  <rect x="510" y="82" width="4" height="146" rx="2" fill="#9ece6a"/>
+  <text x="532" y="116" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#9ece6a">Correct, reliable data</text>
+  <text x="532" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Normalised schemas (3NF) with real constraints</text>
+  <text x="532" y="174" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>All-or-nothing transactions for multi-step actions</text>
+  <text x="532" y="200" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Triggers keep stock history accurate automatically</text>
+  <rect x="32" y="244" width="458" height="146" rx="8" fill="#24283b"/>
+  <rect x="32" y="244" width="4" height="146" rx="2" fill="#e0af68"/>
+  <text x="54" y="278" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#e0af68">Ship and iterate</text>
+  <text x="54" y="310" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Three applications deployed and live</text>
+  <text x="54" y="336" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Versioned database migrations (16 in OrderFlow)</text>
+  <text x="54" y="362" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Scheduled health checks with GitHub Actions</text>
+  <rect x="510" y="244" width="458" height="146" rx="8" fill="#24283b"/>
+  <rect x="510" y="244" width="4" height="146" rx="2" fill="#bb9af7"/>
+  <text x="532" y="278" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#bb9af7">Work as a team</text>
+  <text x="532" y="310" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Feature branches and pull requests</text>
+  <text x="532" y="336" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Clear README, setup and testing documentation</text>
+  <text x="532" y="362" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c0caf5"><tspan fill="#8b93b8">–  </tspan>Five-person team delivery for SSW3401</text>
+</svg>
