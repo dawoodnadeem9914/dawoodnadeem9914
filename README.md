@@ -81,26 +81,40 @@ class DawoodNadeem:
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-|:---|:---|
-| **Languages** | Java · Python · Dart · JavaScript · SQL · HTML5 · CSS3 |
-| **Backend** | Spring Boot · Spring Security · Supabase (Auth, Storage, Realtime) · REST APIs |
-| **Frontend & Mobile** | Flutter · Thymeleaf · Bootstrap 5 · Responsive web design |
-| **Databases** | Oracle Database · PostgreSQL · MySQL |
-| **AI & Data** | OpenAI GPT-4o-mini · Whisper · Web Speech API · ElevenLabs TTS |
-| **Tools & DevOps** | Git · GitHub · GitHub Actions · Maven · IntelliJ IDEA · VS Code · Android Studio |
-| **Deployment** | Railway · Netlify · GitHub Pages |
-| **Currently learning** | Machine Learning · scikit-learn · TensorFlow · NumPy · React |
+<div align="center">
+
+<p align="center"><b>Languages</b></p>
+<table align="center"><tr><td align="center" width="104"><img src="icons/java.svg" width="44" height="44" alt="Java"/><br/><sub><b>Java</b></sub></td><td align="center" width="104"><img src="icons/python.svg" width="44" height="44" alt="Python"/><br/><sub><b>Python</b></sub></td><td align="center" width="104"><img src="icons/dart.svg" width="44" height="44" alt="Dart"/><br/><sub><b>Dart</b></sub></td><td align="center" width="104"><img src="icons/javascript.svg" width="44" height="44" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td><td align="center" width="104"><img src="icons/html5.svg" width="44" height="44" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td><td align="center" width="104"><img src="icons/css3.svg" width="44" height="44" alt="CSS3"/><br/><sub><b>CSS3</b></sub></td></tr></table>
+<p align="center"><b>Frameworks</b></p>
+<table align="center"><tr><td align="center" width="104"><img src="icons/spring.svg" width="44" height="44" alt="Spring Boot"/><br/><sub><b>Spring Boot</b></sub></td><td align="center" width="104"><img src="icons/flutter.svg" width="44" height="44" alt="Flutter"/><br/><sub><b>Flutter</b></sub></td><td align="center" width="104"><img src="icons/thymeleaf.svg" width="44" height="44" alt="Thymeleaf"/><br/><sub><b>Thymeleaf</b></sub></td><td align="center" width="104"><img src="icons/bootstrap.svg" width="44" height="44" alt="Bootstrap"/><br/><sub><b>Bootstrap</b></sub></td></tr></table>
+<p align="center"><b>Databases &amp; Backend</b></p>
+<table align="center"><tr><td align="center" width="104"><img src="icons/oracle.svg" width="44" height="44" alt="Oracle"/><br/><sub><b>Oracle</b></sub></td><td align="center" width="104"><img src="icons/postgresql.svg" width="44" height="44" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td><td align="center" width="104"><img src="icons/mysql.svg" width="44" height="44" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td><td align="center" width="104"><img src="icons/supabase.svg" width="44" height="44" alt="Supabase"/><br/><sub><b>Supabase</b></sub></td></tr></table>
+<p align="center"><b>Tools &amp; Deployment</b></p>
+<table align="center"><tr><td align="center" width="104"><img src="icons/git.svg" width="44" height="44" alt="Git"/><br/><sub><b>Git</b></sub></td><td align="center" width="104"><img src="icons/githubactions.svg" width="44" height="44" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td><td align="center" width="104"><img src="icons/maven.svg" width="44" height="44" alt="Maven"/><br/><sub><b>Maven</b></sub></td><td align="center" width="104"><img src="icons/intellij.svg" width="44" height="44" alt="IntelliJ IDEA"/><br/><sub><b>IntelliJ IDEA</b></sub></td><td align="center" width="104"><img src="icons/vscode.svg" width="44" height="44" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td><td align="center" width="104"><img src="icons/androidstudio.svg" width="44" height="44" alt="Android Studio"/><br/><sub><b>Android Studio</b></sub></td><td align="center" width="104"><img src="icons/netlify.svg" width="44" height="44" alt="Netlify"/><br/><sub><b>Netlify</b></sub></td></tr></table>
+
+</div>
 
 ---
 
 ## ⚡ Skills Overview
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/skills/proficiency.svg" width="100%" alt="Skills overview: core, working knowledge and currently learning"/>
-
-</div>
+<table>
+  <tr>
+    <th width="33%" align="left">Core</th>
+    <th width="33%" align="left">Working knowledge</th>
+    <th width="33%" align="left">Currently learning</th>
+  </tr>
+  <tr>
+    <td><sub>Used across most of my projects</sub></td>
+    <td><sub>Used in shipped projects</sub></td>
+    <td><sub>Through courses and side projects</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="icons/java.svg" width="18" height="18" alt=""/>&nbsp; Java<br/><br/><img src="icons/spring.svg" width="18" height="18" alt=""/>&nbsp; Spring Boot<br/><br/><img src="icons/postgresql.svg" width="18" height="18" alt=""/>&nbsp; SQL (Oracle, PostgreSQL)<br/><br/><img src="icons/html5.svg" width="18" height="18" alt=""/>&nbsp; HTML &amp; CSS<br/><br/><img src="icons/git.svg" width="18" height="18" alt=""/>&nbsp; Git &amp; GitHub</td>
+    <td valign="top"><img src="icons/python.svg" width="18" height="18" alt=""/>&nbsp; Python<br/><br/><img src="icons/javascript.svg" width="18" height="18" alt=""/>&nbsp; JavaScript<br/><br/><img src="icons/flutter.svg" width="18" height="18" alt=""/>&nbsp; Flutter &amp; Dart<br/><br/><img src="icons/supabase.svg" width="18" height="18" alt=""/>&nbsp; Supabase<br/><br/><img src="icons/spring.svg" width="18" height="18" alt=""/>&nbsp; Spring Security</td>
+    <td valign="top"><img src="icons/scikitlearn.svg" width="18" height="18" alt=""/>&nbsp; Machine Learning (scikit-learn)<br/><br/><img src="icons/tensorflow.svg" width="18" height="18" alt=""/>&nbsp; TensorFlow<br/><br/><img src="icons/numpy.svg" width="18" height="18" alt=""/>&nbsp; NumPy<br/><br/><img src="icons/react.svg" width="18" height="18" alt=""/>&nbsp; React</td>
+  </tr>
+</table>
 
 ---
 
