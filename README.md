@@ -23,7 +23,7 @@
 
 | Project | Stack | Live URL |
 |:---|:---|:---|
-| 📦 **OrderFlow** | Flutter · Supabase · Netlify | [![Live](https://img.shields.io/badge/🌐_Try_It_Live-0F8B83?style=for-the-badge&logo=flutter&logoColor=white)](https://orderflow-sme.netlify.app) |
+| 📦 **OrderFlow** | Flutter · Supabase · Netlify | [![Live](https://img.shields.io/badge/🌐_Try_It_Live-0F8B83?style=for-the-badge&logo=flutter&logoColor=white)](https://orderflow-my.netlify.app) |
 | 🤖 **AI Mock Interview Coach** | JavaScript · GPT-4o-mini · GitHub Pages | [![Live](https://img.shields.io/badge/🌐_Try_It_Live-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dawoodnadeem9914.github.io/AI_Project) |
 | 🏛️ **Enterprise Library System** | Spring Boot · Oracle DB · Railway | [![Live](https://img.shields.io/badge/🌐_Try_It_Live-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://librarydatabaseproject-production.up.railway.app) |
 
@@ -138,7 +138,7 @@ class DawoodNadeem:
 <td colspan="2" valign="top">
 
 ### 📦 OrderFlow — SME Order Management & Multi-Shop Marketplace
-[![View Repo](https://img.shields.io/badge/View%20Repo-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/dawoodnadeem9914/OrderFlow) [![🌐 Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=flat-square&logo=netlify&logoColor=white)](https://orderflow-sme.netlify.app) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+[![View Repo](https://img.shields.io/badge/View%20Repo-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/dawoodnadeem9914/OrderFlow) [![🌐 Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=flat-square&logo=netlify&logoColor=white)](https://orderflow-my.netlify.app) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 > *Small businesses take orders on WhatsApp and notebooks — OrderFlow puts orders, stock and customers in one place.*
 
@@ -226,7 +226,7 @@ Python implementations of classical AI state-space search strategies used by int
 | Q2 | ~~Deploy AI Interview Coach with a live public URL~~ [🌐 Live!](https://dawoodnadeem9914.github.io/AI_Project) | ✅ Done |
 | Q2 | Build personal portfolio website (`dawoodnadeem9914.github.io`) | 🔄 In Progress |
 | Q2 | ~~Deploy Enterprise Library System to Railway~~ [🌐 Live!](https://librarydatabaseproject-production.up.railway.app) | ✅ Done |
-| Q4 | ~~Ship OrderFlow — Flutter + Supabase marketplace for SMEs~~ [🌐 Live!](https://orderflow-sme.netlify.app) | ✅ Done |
+| Q4 | ~~Ship OrderFlow — Flutter + Supabase marketplace for SMEs~~ [🌐 Live!](https://orderflow-my.netlify.app) | ✅ Done |
 | Q3 | Complete Machine Learning specialisation (Coursera / fast.ai) | 📋 Planned |
 | Q3 | Land a software engineering internship | 🎯 Target |
 | Q4 | Make first open source contribution (PR merged) | 📋 Planned |
