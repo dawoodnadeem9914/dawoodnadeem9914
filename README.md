@@ -9,7 +9,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=650&lines=Open+to+Internships+%26+Junior+SWE+Roles;Building+AI-Powered+Interview+Coach;Spring+Boot+%7C+Oracle+DB+%7C+Python;Learning+Machine+Learning+%26+React;Malaysia+open+to+remote+worldwide)](https://github.com/dawoodnadeem9914)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=650&lines=Open+to+Internships+%26+Junior+SWE+Roles;Building+AI-Powered+Interview+Coach;Shipped+OrderFlow+%E2%80%94+Flutter+%2B+Supabase;Spring+Boot+%7C+Oracle+DB+%7C+Python;Learning+Machine+Learning+%26+React;Based+in+Malaysia+%E2%80%94+open+to+remote+roles)](https://github.com/dawoodnadeem9914)
 
 </div>
 
@@ -19,11 +19,12 @@
 
 <div align="center">
 
-> 🚀 **Both projects are live and accessible right now — click to try them!**
+> 🚀 **All projects below are live and accessible right now — click to try them!**
 
 | Project | Stack | Live URL |
 |:---|:---|:---|
-| 🤖 **AI Mock Interview Coach** | Python · AI · GitHub Pages | [![Live](https://img.shields.io/badge/🌐_Try_It_Live-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dawoodnadeem9914.github.io/AI_Project) |
+| 📦 **OrderFlow** | Flutter · Supabase · Netlify | [![Live](https://img.shields.io/badge/🌐_Try_It_Live-0F8B83?style=for-the-badge&logo=flutter&logoColor=white)](https://orderflow-sme.netlify.app) |
+| 🤖 **AI Mock Interview Coach** | JavaScript · GPT-4o-mini · GitHub Pages | [![Live](https://img.shields.io/badge/🌐_Try_It_Live-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dawoodnadeem9914.github.io/AI_Project) |
 | 🏛️ **Enterprise Library System** | Spring Boot · Oracle DB · Railway | [![Live](https://img.shields.io/badge/🌐_Try_It_Live-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)](https://librarydatabaseproject-production.up.railway.app) |
 
 </div>
@@ -36,24 +37,24 @@
 class DawoodNadeem:
     def __init__(self):
         self.name        = "Dawood Nadeem"
-        self.university  = "University Putra Malaysia (UPM)"
+        self.university  = "Universiti Putra Malaysia (UPM)"
         self.degree      = "Bachelor of Computer Science"
-        self.year        = "2nd Year  (2023 – Present)"
+        self.year        = "2023 – Present"
         self.location    = "Malaysia 🇲🇾"
         self.email       = "Captaindawood12@gmail.com"
 
     @property
     def tech_stack(self):
         return dict(
-            languages  = ["Java", "Python", "JavaScript", "HTML", "CSS", "SQL"],
-            frameworks = ["Spring Boot", "Spring Security", "Thymeleaf", "Bootstrap 5"],
-            databases  = ["Oracle DB", "MySQL"],
-            tools      = ["Git", "GitHub", "IntelliJ IDEA", "VS Code", "Maven"],
+            languages  = ["Java", "Python", "Dart", "JavaScript", "HTML", "CSS", "SQL"],
+            frameworks = ["Flutter", "Spring Boot", "Spring Security", "Thymeleaf", "Bootstrap 5"],
+            databases  = ["Oracle DB", "PostgreSQL", "Supabase", "MySQL"],
+            tools      = ["Git", "GitHub", "IntelliJ IDEA", "VS Code", "Android Studio", "Maven"],
             learning   = ["Machine Learning", "scikit-learn", "TensorFlow", "React.js"],
         )
 
     def current_project(self):
-        return "🤖 AI Mock Interview Coach — free, AI-powered interview prep for everyone"
+        return "📦 OrderFlow — order management + multi-shop marketplace for SMEs (Flutter + Supabase)"
 
     def open_to(self):
         return ["Internships 🎯", "Junior Software Engineer 💼", "Graduate Roles 🎓"]
@@ -68,11 +69,11 @@ class DawoodNadeem:
 
 <table width="100%">
   <tr>
-    <td><b>🏛️ University Putra Malaysia (UPM)</b></td>
+    <td><b>🏛️ Universiti Putra Malaysia (UPM)</b></td>
     <td align="right">Bachelor of Computer Science &nbsp;|&nbsp; 2023 – Present</td>
   </tr>
   <tr>
-    <td colspan="2"><em>&nbsp;Data Structures & Algorithms · Artificial Intelligence · Enterprise Application Development · Database Systems · OOP</em></td>
+    <td colspan="2"><em>&nbsp;Data Structures & Algorithms · Artificial Intelligence · Enterprise Application Development · Mobile Application Development · Database Systems · OOP</em></td>
   </tr>
 </table>
 
@@ -85,12 +86,14 @@ class DawoodNadeem:
 ### 💻 Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### ⚙️ Frameworks & Tools
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
@@ -100,9 +103,12 @@ class DawoodNadeem:
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
 ### 🗄️ Databases
 ![Oracle](https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### 🌱 Currently Learning
@@ -128,6 +134,23 @@ class DawoodNadeem:
 ## 🚀 Featured Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 📦 OrderFlow — SME Order Management & Multi-Shop Marketplace
+[![View Repo](https://img.shields.io/badge/View%20Repo-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/dawoodnadeem9914/OrderFlow) [![🌐 Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=flat-square&logo=netlify&logoColor=white)](https://orderflow-sme.netlify.app) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+> *Small businesses take orders on WhatsApp and notebooks — OrderFlow puts orders, stock and customers in one place.*
+
+Android + web app (team of 5, SSW3401) where business owners manage customers, products, orders, stock, payments and one-page PDF invoices, and customers order from every listed shop through a shared marketplace.
+
+**✦ Multi-shop cart → one checkout creates one order per shop (all-or-nothing transaction)**
+**✦ PostgreSQL Row Level Security + server-side RPC validation of prices, stock and delivery fees**
+**✦ Real-time notifications, low-stock alerts, sales reports with CSV export**
+**✦ Duplicate-customer prevention & merge · 16 versioned SQL migrations**
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -189,14 +212,6 @@ Python implementations of classical AI state-space search strategies used by int
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=dawoodnadeem9914&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&card_width=400" height="175" alt="GitHub Stats"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dawoodnadeem9914&layout=compact&theme=tokyonight&hide_border=true&langs_count=7" height="175" alt="Top Languages"/>
-
-</div>
-
-<div align="center">
 <img src="https://streak-stats.demolab.com?user=dawoodnadeem9914&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&card_width=750" width="750" alt="GitHub Streak"/>
 </div>
 
@@ -210,7 +225,7 @@ Python implementations of classical AI state-space search strategies used by int
 
 ---
 
-## 🎯 2026 Goals & Roadmap
+## 🎯 Goals & Roadmap
 
 <div align="center">
 
@@ -219,6 +234,7 @@ Python implementations of classical AI state-space search strategies used by int
 | Q2 | ~~Deploy AI Interview Coach with a live public URL~~ [🌐 Live!](https://dawoodnadeem9914.github.io/AI_Project) | ✅ Done |
 | Q2 | Build personal portfolio website (`dawoodnadeem9914.github.io`) | 🔄 In Progress |
 | Q2 | ~~Deploy Enterprise Library System to Railway~~ [🌐 Live!](https://librarydatabaseproject-production.up.railway.app) | ✅ Done |
+| Q4 | ~~Ship OrderFlow — Flutter + Supabase marketplace for SMEs~~ [🌐 Live!](https://orderflow-sme.netlify.app) | ✅ Done |
 | Q3 | Complete Machine Learning specialisation (Coursera / fast.ai) | 📋 Planned |
 | Q3 | Land a software engineering internship | 🎯 Target |
 | Q4 | Make first open source contribution (PR merged) | 📋 Planned |
@@ -232,8 +248,9 @@ Python implementations of classical AI state-space search strategies used by int
 
 ```text
 🤖  I built an AI interview coach as a 2nd-year student — before taking an AI elective
-🏛️  My library system uses Spring Security with 3 roles: Admin, Librarian & Member
-🗄️  I've designed relational schemas in Oracle DB with proper foreign keys & constraints
+🏛️  My library system uses Spring Security with 4 roles: Admin, Librarian, Staff & Member
+🗄️  I've designed relational schemas in Oracle and PostgreSQL with RLS, triggers & constraints
+📦  OrderFlow places one order per shop from a single multi-shop checkout — atomically
 🌏  Based in Malaysia — open to remote roles and relocation worldwide
 📚  Currently reading: "Hands-On ML with Scikit-Learn, Keras & TensorFlow"
 ☕  Most productive at night — best code happens after 11 PM
