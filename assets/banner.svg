@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="1" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+  </g>
+  <text x="72" y="92" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="16" fill="#22D3EE" letter-spacing="2">HELLO, I'M</text>
+  <text x="70" y="160" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" fill="#F8FAFC">Dawood Nadeem</text>
+  <text x="72" y="206" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#CBD5E1">Software Engineer · Full-Stack &amp; Mobile Developer</text>
+  <text x="72" y="244" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#94A3B8">Computer Science at Universiti Putra Malaysia · Based in Malaysia</text>
+  <g transform="translate(72 266)">
+    <rect width="318" height="34" rx="17" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.5"/>
+    <circle cx="20" cy="17" r="5" fill="#34D399"/>
+    <text x="34" y="23" font-family="'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#A5F3FC">Open to internships &amp; graduate roles</text>
+  </g>
+  <!-- code window -->
+  <g transform="translate(800 70)">
+    <rect width="330" height="190" rx="14" fill="#0F172A" stroke="#334155"/>
+    <circle cx="22" cy="22" r="6" fill="#F87171"/><circle cx="42" cy="22" r="6" fill="#FBBF24"/><circle cx="62" cy="22" r="6" fill="#34D399"/>
+    <text x="24" y="66" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="15" fill="#818CF8">const <tspan fill="#F8FAFC">focus</tspan> <tspan fill="#94A3B8">= [</tspan></text>
+    <text x="44" y="94" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="15" fill="#A5F3FC">"Flutter + Supabase",</text>
+    <text x="44" y="120" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="15" fill="#A5F3FC">"Spring Boot + SQL",</text>
+    <text x="44" y="146" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="15" fill="#A5F3FC">"Applied AI",</text>
+    <text x="24" y="172" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="15" fill="#94A3B8">];</text>
+  </g>
+</svg>
