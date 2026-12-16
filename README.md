@@ -133,11 +133,14 @@ class DawoodNadeem:
 
 ## 🧭 Engineering Approach
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/skills/approach.svg" width="100%" alt="How I build software: security by default, correct and reliable data, ship and iterate, work as a team"/>
-
-</div>
+| Focus | How it shows in my work |
+|:---|:---|
+| **Clean, maintainable code** | Layered MVC architecture in Spring Boot (Library Pro) · core data structures written from scratch in Java · modular service layers in Flutter (OrderFlow) |
+| **Solid data design** | Oracle schema normalised to 3NF (Library Pro) · PostgreSQL transactions and triggers (OrderFlow) · session and progress tracking in Supabase (AI Interview Coach) |
+| **Security first** | Role-based access control with Spring Security (Library Pro) · Row Level Security and server-side validation (OrderFlow) · authenticated user data (AI Interview Coach) |
+| **Algorithms & applied AI** | BFS, DFS, UCS, Greedy and A* search (AI Search) · sorting and searching algorithms (Data Structures) · GPT-4o-mini answer scoring with speech input (AI Interview Coach) |
+| **User-focused design** | Voice-first interview practice (AI Interview Coach) · responsive Bootstrap 5 dashboards (Library Pro) · one codebase for Android and web (OrderFlow) |
+| **Shipping to production** | Live on Railway, GitHub Pages and Netlify · PDF, Excel and CSV reporting · Git workflow with branches and pull requests |
 
 ---
 
