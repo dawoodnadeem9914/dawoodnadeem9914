@@ -121,11 +121,11 @@ class DawoodNadeem:
 
 ---
 
-## ⚡ Skill Proficiency
+## ⚡ Skills Overview
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/skills/proficiency.png" width="100%" alt="Skill Proficiency"/>
+<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/skills/proficiency.svg" width="100%" alt="Skills overview: core, working knowledge and currently learning"/>
 
 </div>
 
@@ -217,14 +217,6 @@ Python implementations of classical AI state-space search strategies used by int
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dawoodnadeem9914&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
-</div>
-
----
-
 ## 🎯 Goals & Roadmap
 
 <div align="center">
@@ -258,11 +250,11 @@ Python implementations of classical AI state-space search strategies used by int
 
 ---
 
-## 🏆 Trophies & Achievements
+## 🏆 Highlights
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/trophies/multilanguage.svg" width="155" alt="MultiLanguage"/>&nbsp;<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/trophies/commits.svg" width="155" alt="Commits"/>&nbsp;<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/trophies/repositories.svg" width="155" alt="Repositories"/>&nbsp;<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/trophies/stars.svg" width="155" alt="Stars"/>&nbsp;<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/trophies/experience.svg" width="155" alt="Experience"/>&nbsp;<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/trophies/ai-builder.svg" width="155" alt="AI Builder"/>
+<img src="https://raw.githubusercontent.com/dawoodnadeem9914/dawoodnadeem9914/main/trophies/highlights.svg" width="100%" alt="Highlights: 3 live applications, 16 database migrations, 9 pull requests, 4 access roles, 5-person team"/>
 
 </div>
 

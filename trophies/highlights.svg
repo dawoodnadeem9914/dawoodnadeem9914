@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+  <rect x="1" y="1" width="187" height="148" rx="10" fill="#1a1b27" stroke="#2f334d"/>
+  <text x="20" y="62" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#7aa2f7">3</text>
+  <text x="20" y="94" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#c0caf5">Live applications</text>
+  <text x="20" y="118" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#8b93b8">OrderFlow, Coach, Library</text>
+  <rect x="204" y="1" width="187" height="148" rx="10" fill="#1a1b27" stroke="#2f334d"/>
+  <text x="223" y="62" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#7aa2f7">16</text>
+  <text x="223" y="94" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#c0caf5">Database migrations</text>
+  <text x="223" y="118" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#8b93b8">Versioned SQL schema</text>
+  <rect x="407" y="1" width="187" height="148" rx="10" fill="#1a1b27" stroke="#2f334d"/>
+  <text x="426" y="62" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#7aa2f7">9</text>
+  <text x="426" y="94" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#c0caf5">Pull requests</text>
+  <text x="426" y="118" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#8b93b8">Team workflow on OrderFlow</text>
+  <rect x="609" y="1" width="187" height="148" rx="10" fill="#1a1b27" stroke="#2f334d"/>
+  <text x="628" y="62" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#7aa2f7">4</text>
+  <text x="628" y="94" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#c0caf5">Access roles</text>
+  <text x="628" y="118" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#8b93b8">Spring Security RBAC</text>
+  <rect x="812" y="1" width="187" height="148" rx="10" fill="#1a1b27" stroke="#2f334d"/>
+  <text x="831" y="62" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#7aa2f7">5</text>
+  <text x="831" y="94" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#c0caf5">Team members</text>
+  <text x="831" y="118" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#8b93b8">SSW3401 group project</text>
+</svg>
